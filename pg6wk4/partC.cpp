@@ -86,8 +86,7 @@ void c3() {
     delete b;
 
     std::cout << "after delete" << std::endl;
-// Without delete, the destructor would not be called
-// and the allocated memory would not be freed, causing a memory leak.
+// Without delete, the destructor would not be called and the allocated memory would not be freed, causing a memory leak.
 }
 
 int main() {

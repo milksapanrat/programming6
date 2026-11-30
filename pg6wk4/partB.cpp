@@ -28,8 +28,7 @@ private:
     double balance;
 
 public:
-    // accountNo must be initialized in the initializer list because
-    // const members cannot be assigned values inside the constructor body.
+    // accountNo must be initialized in the initializer list because const members cannot be assigned values inside the constructor body.
     Account(std::string no, double b) : accountNo(no), balance(b) {
         if (balance < 0) {
             balance = 0;
