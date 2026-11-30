@@ -14,7 +14,7 @@
 // Passing AttendanceSheet by value creates a copy of the object. Both objects share the same present pointer. When the copied object is destroyed, it deletes the shared memory.
 // The original object then has an invalid pointer. This can cause a crash or double deletion.
 
-// Safe declaration: Pass the object by reference to avoid copying.
+// Safe declaration: Pass the object by reference to avoid copying
 
 //void report(const AttendanceSheet& s) {
     // Report attendance here
